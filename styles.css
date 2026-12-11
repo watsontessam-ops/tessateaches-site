@@ -96,14 +96,16 @@ section.band { padding: 76px 0; }
 .card p { color: var(--muted); margin: 0; font-size: .97rem; }
 
 /* Freebie / signup */
-.signup { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-.freebie-mock { background: var(--white); border-radius: var(--radius); overflow: hidden; color: var(--navy); box-shadow: 0 18px 40px rgba(34,52,79,.14); transform: rotate(-2deg); max-width: 380px; margin: 0 auto; width: 100%; }
-.freebie-mock .in { padding: 22px 24px 26px; }
+.signup { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.freebie-mock { background: var(--white); border-radius: var(--radius); overflow: hidden; color: var(--navy); box-shadow: 0 18px 40px rgba(34,52,79,.14); transform: rotate(-2deg); max-width: 500px; margin: 0 auto; width: 100%; }
+.freebie-mock .in { padding: 32px 34px 38px; }
+.freebie-mock .pat { height: 26px; }
+.freebie-mock h3 { font-size: 2.1rem; }
 .freebie-mock h3 { margin: .2em 0 0; }
-.freebie-mock .chart { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
-.freebie-mock .chart div { background: var(--powder); border-radius: 12px; padding: 14px; font-size: .85rem; }
+.freebie-mock .chart { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
+.freebie-mock .chart div { background: var(--powder); border-radius: 14px; padding: 22px 18px; font-size: 1rem; line-height: 1.35; }
 .freebie-mock .chart div:last-child { background: var(--blush-light); }
-.freebie-mock .chart strong { display: block; font-family: var(--head); font-weight: 800; font-size: 1.2rem; }
+.freebie-mock .chart strong { display: block; font-family: var(--head); font-weight: 800; font-size: 1.9rem; margin-bottom: 4px; }
 .form { display: flex; flex-direction: column; gap: 10px; max-width: 440px; }
 .form label { font-family: var(--head); font-weight: 300; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--navy); }
 .form input { font: inherit; padding: 14px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); color: var(--navy); }
